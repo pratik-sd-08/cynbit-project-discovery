@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root { font-family: "DM Sans", sans-serif; color: #f4f4f5; background: #09090f; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #8b5cf6; color: white; }
+.display { font-family: "Manrope", sans-serif; }
